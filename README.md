@@ -26,7 +26,7 @@ Welcome to Quick Grocery – your go-to solution for launching a robust online g
 
 ## Getting Started
 
-1. **Clone the Repository:** `git clone https://github.com/exclusiveabhi/quick-grocery.git`
+1. **Clone the Repository:** `git clone https://github.com/exclusiveabhi/quickgrocery.git`
 2. **Configure the Database:** Set up and configure your chosen database.
 
 
